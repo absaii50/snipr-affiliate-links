@@ -1,0 +1,220 @@
+.snipr-afl-bio-page,
+.snipr-afl-public-create-page {
+  margin: 0;
+  background: var(--snipr-bio-bg, #0f172a);
+  color: #e2e8f0;
+}
+
+.snipr-afl-bio-theme-light.snipr-afl-bio-page,
+.snipr-afl-bio-theme-light {
+  --snipr-bio-bg: #f8fafc;
+  color: #0f172a;
+}
+.snipr-afl-bio-theme-light .snipr-afl-bio-card { background: #fff; border-color: #e2e8f0; }
+.snipr-afl-bio-theme-light .snipr-afl-bio-title { color: #0f172a; }
+.snipr-afl-bio-theme-light .snipr-afl-bio-subtitle { color: #64748b; }
+
+.snipr-afl-bio-theme-gradient.snipr-afl-bio-page { background: linear-gradient(160deg, #1e1b4b, #0f172a 45%, #134e4a); }
+.snipr-afl-bio-theme-neon.snipr-afl-bio-page { background: #050505; }
+.snipr-afl-bio-theme-neon .snipr-afl-bio-link { box-shadow: 0 0 18px rgba(139, 92, 246, 0.45); }
+.snipr-afl-bio-theme-minimal .snipr-afl-bio-link { background: #1e293b; border: 1px solid #334155; }
+
+.snipr-afl-bio-btn-pill .snipr-afl-bio-link { border-radius: 999px; }
+.snipr-afl-bio-btn-outline .snipr-afl-bio-link {
+  background: transparent;
+  border: 2px solid #8b5cf6;
+  color: #f8fafc !important;
+}
+
+.snipr-afl-bio-social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin: 0 0 18px;
+}
+
+.snipr-afl-bio-social-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  text-decoration: none;
+  background: #1e293b;
+  color: #f8fafc !important;
+  font-weight: 700;
+  font-size: 14px;
+  border: 1px solid #334155;
+}
+
+.snipr-afl-bio-social-icon:hover { background: #334155; }
+
+.snipr-afl-bio-link-icon { margin-right: 6px; }
+
+.snipr-afl-bio-powered {
+  margin: 18px 0 0;
+  text-align: center;
+  font-size: 12px;
+  opacity: 0.55;
+}
+.snipr-afl-bio-powered a { color: inherit; }
+
+@keyframes snipr-bio-fade-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes snipr-bio-slide-in {
+  from { opacity: 0; transform: translateX(-12px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+.snipr-afl-bio-anim-fade .snipr-afl-bio-card { animation: snipr-bio-fade-in 0.5s ease-out; }
+.snipr-afl-bio-anim-fade .snipr-afl-bio-link { animation: snipr-bio-fade-in 0.45s ease-out backwards; }
+.snipr-afl-bio-anim-fade .snipr-afl-bio-link:nth-child(1) { animation-delay: 0.05s; }
+.snipr-afl-bio-anim-fade .snipr-afl-bio-link:nth-child(2) { animation-delay: 0.1s; }
+.snipr-afl-bio-anim-fade .snipr-afl-bio-link:nth-child(3) { animation-delay: 0.15s; }
+.snipr-afl-bio-anim-fade .snipr-afl-bio-link:nth-child(4) { animation-delay: 0.2s; }
+.snipr-afl-bio-anim-fade .snipr-afl-bio-link:nth-child(5) { animation-delay: 0.25s; }
+
+.snipr-afl-bio-anim-slide .snipr-afl-bio-card { animation: snipr-bio-slide-in 0.45s ease-out; }
+.snipr-afl-bio-anim-slide .snipr-afl-bio-link { animation: snipr-bio-slide-in 0.4s ease-out backwards; }
+.snipr-afl-bio-anim-slide .snipr-afl-bio-link:nth-child(n) { animation-delay: calc(0.05s * var(--i, 1)); }
+
+.snipr-afl-bio-anim-stagger .snipr-afl-bio-link {
+  opacity: 0;
+  animation: snipr-bio-fade-in 0.4s ease-out forwards;
+}
+.snipr-afl-bio-anim-stagger .snipr-afl-bio-link:nth-child(1) { animation-delay: 0.08s; }
+.snipr-afl-bio-anim-stagger .snipr-afl-bio-link:nth-child(2) { animation-delay: 0.16s; }
+.snipr-afl-bio-anim-stagger .snipr-afl-bio-link:nth-child(3) { animation-delay: 0.24s; }
+.snipr-afl-bio-anim-stagger .snipr-afl-bio-link:nth-child(4) { animation-delay: 0.32s; }
+.snipr-afl-bio-anim-stagger .snipr-afl-bio-link:nth-child(5) { animation-delay: 0.4s; }
+
+.snipr-afl-prettypay-checkout { text-align: center; padding: 1rem; }
+.snipr-afl-prettypay-price { font-size: 1.5rem; font-weight: 700; margin: 0 0 0.75rem; }
+.snipr-afl-prettypay-btn {
+  display: inline-block;
+  padding: 12px 24px;
+  background: linear-gradient(135deg, #8b5cf6, #06b6d4);
+  color: #fff !important;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.snipr-afl-bio-wrap {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.snipr-afl-bio-card {
+  width: 100%;
+  max-width: 520px;
+  background: #111827;
+  border: 1px solid #1f2937;
+  border-radius: 16px;
+  padding: 22px;
+  box-shadow: 0 12px 34px rgba(2, 6, 23, 0.45);
+}
+
+.snipr-afl-bio-avatar {
+  width: 84px;
+  height: 84px;
+  border-radius: 999px;
+  overflow: hidden;
+  margin: 0 auto 14px;
+  border: 3px solid #334155;
+}
+
+.snipr-afl-bio-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.snipr-afl-bio-title {
+  margin: 0;
+  text-align: center;
+  color: #f8fafc;
+  font-size: 1.5rem;
+}
+
+.snipr-afl-bio-subtitle {
+  margin: 10px 0 20px;
+  text-align: center;
+  color: #94a3b8;
+}
+
+.snipr-afl-bio-links {
+  display: grid;
+  gap: 10px;
+}
+
+.snipr-afl-bio-link {
+  display: block;
+  text-align: center;
+  text-decoration: none;
+  color: #f8fafc !important;
+  background: linear-gradient(135deg, #6366f1, #06b6d4);
+  border-radius: 10px;
+  padding: 12px 14px;
+  font-weight: 600;
+}
+
+.snipr-afl-bio-link:hover {
+  filter: brightness(1.06);
+}
+
+.snipr-afl-bio-empty {
+  margin: 0;
+  text-align: center;
+  color: #94a3b8;
+}
+
+.snipr-afl-public-note,
+.snipr-afl-public-success,
+.snipr-afl-public-error {
+  margin: 0 0 14px;
+}
+
+.snipr-afl-public-success {
+  color: #22c55e;
+}
+
+.snipr-afl-public-error {
+  color: #f87171;
+}
+
+.snipr-afl-public-form {
+  display: grid;
+  gap: 12px;
+}
+
+.snipr-afl-public-form label {
+  display: grid;
+  gap: 6px;
+  font-size: 0.92rem;
+  color: #cbd5e1;
+}
+
+.snipr-afl-public-form input {
+  width: 100%;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  padding: 9px 10px;
+  background: #0b1220;
+  color: #e2e8f0;
+}
+
+.snipr-afl-public-form button {
+  border: 0;
+  border-radius: 8px;
+  padding: 11px 14px;
+  font-weight: 600;
+  background: #8b5cf6;
+  color: #fff;
+  cursor: pointer;
+}

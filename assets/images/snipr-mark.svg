@@ -1,0 +1,11 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <defs>
+    <linearGradient id="snipr-grad" x1="4" y1="4" x2="20" y2="20" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+  </defs>
+  <path d="M13.5 10.5 L10.5 7.5 a3.5 3.5 0 1 0 -4.95 4.95 L8.5 15.5" stroke="url(#snipr-grad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M10.5 13.5 L13.5 16.5 a3.5 3.5 0 1 0 4.95 -4.95 L15.5 8.5" stroke="url(#snipr-grad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M10 14 L14 10" stroke="url(#snipr-grad)" stroke-width="2" stroke-linecap="round" stroke-dasharray="0.5 3"/>
+</svg>

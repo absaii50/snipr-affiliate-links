@@ -1,0 +1,269 @@
+/* Snipr Links v2.4 — brand design system (snipr.sh) */
+
+.snipr-afl-app {
+  --snipr-purple: #8b5cf6;
+  --snipr-cyan: #06b6d4;
+  --afl-accent: var(--snipr-purple);
+  --afl-accent-2: var(--snipr-cyan);
+  --afl-bg: #f8fafc;
+  --afl-surface: #ffffff;
+  --afl-border: #e2e8f0;
+  --afl-text: #0f172a;
+  --afl-muted: #64748b;
+  margin: 0 -20px 0 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* ── Topbar ── */
+.snipr-afl-topbar {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 12px 24px;
+  background: linear-gradient(90deg, #0f172a 0%, #1e1b4b 50%, #0f172a 100%);
+  color: #f8fafc;
+  border-bottom: 1px solid rgba(139, 92, 246, 0.25);
+}
+.snipr-afl-brand { font-weight: 700; font-size: 15px; display: flex; align-items: center; gap: 12px; }
+.snipr-afl-brand-logo { border-radius: 8px; background: rgba(255,255,255,0.08); padding: 2px; }
+.snipr-afl-brand-text { display: flex; flex-direction: column; line-height: 1.2; }
+.snipr-afl-brand-text strong { font-size: 15px; font-weight: 700; letter-spacing: -0.02em; }
+.snipr-afl-brand-text small { font-size: 11px; font-weight: 500; color: #a5b4fc; opacity: 0.9; }
+.snipr-afl-brand-mark {
+  width: 28px; height: 28px; border-radius: 8px;
+  background: linear-gradient(135deg, var(--snipr-purple), var(--snipr-cyan));
+  display: inline-flex; align-items: center; justify-content: center; font-weight: 800;
+}
+.snipr-afl-topbar-meta { display: flex; align-items: center; gap: 14px; font-size: 13px; }
+.snipr-afl-topbar-link { color: #c4b5fd; text-decoration: none; font-weight: 500; }
+.snipr-afl-topbar-link:hover { color: #e9d5ff; }
+.snipr-afl-pill { padding: 4px 10px; border-radius: 999px; font-size: 11px; font-weight: 600; }
+.snipr-afl-pill-ok { background: rgba(6, 182, 212, 0.2); color: #67e8f9; border: 1px solid rgba(6, 182, 212, 0.35); }
+.snipr-afl-pill-warn { background: rgba(139, 92, 246, 0.2); color: #ddd6fe; border: 1px solid rgba(139, 92, 246, 0.35); }
+
+/* ── Shell ── */
+.snipr-afl-shell { display: grid; grid-template-columns: 220px 1fr; min-height: calc(100vh - 120px); }
+.snipr-afl-sidebar { background: var(--afl-surface); border-right: 1px solid var(--afl-border); padding: 16px 10px; }
+.snipr-afl-nav { display: flex; flex-direction: column; gap: 4px; }
+.snipr-afl-nav-item {
+  display: flex; align-items: center; gap: 8px; padding: 10px 12px;
+  border-radius: 10px; color: var(--afl-text); text-decoration: none; font-size: 13px; font-weight: 500;
+}
+.snipr-afl-nav-item:hover { background: #f1f5f9; }
+.snipr-afl-nav-item.is-active { background: linear-gradient(90deg, #ede9fe, #ecfeff); color: #5b21b6; border-left: 3px solid var(--snipr-purple); }
+.snipr-afl-nav-cta.button-primary {
+  background: linear-gradient(135deg, var(--snipr-purple), #7c3aed) !important;
+  border: none !important;
+  box-shadow: 0 4px 14px rgba(139, 92, 246, 0.35);
+}
+.snipr-afl-nav-footer { margin-top: 20px; padding: 0 4px; }
+.snipr-afl-nav-cta { width: 100%; text-align: center; justify-content: center; }
+
+.snipr-afl-main { background: var(--afl-bg); padding: 0; overflow-x: auto; }
+
+/* ── Page hero (theme variants) ── */
+.snipr-afl-page-hero {
+  display: flex; align-items: flex-start; justify-content: space-between; gap: 16px;
+  padding: 28px 32px; border-bottom: 1px solid var(--afl-border);
+}
+.snipr-afl-page-hero h1 { margin: 0; font-size: 26px; font-weight: 800; letter-spacing: -0.02em; }
+.snipr-afl-page-subtitle { margin: 6px 0 0; color: var(--afl-muted); font-size: 14px; }
+.snipr-afl-page-body { padding: 24px 32px 40px; display: flex; flex-direction: column; gap: 20px; }
+
+/* Theme: Analytics */
+.snipr-afl-theme-analytics .snipr-afl-page-hero {
+  background: linear-gradient(135deg, #4c1d95 0%, #7c3aed 35%, #0891b2 100%);
+  color: #fff; border: none;
+}
+.snipr-afl-theme-analytics .snipr-afl-page-subtitle { color: #ddd6fe; }
+
+/* Theme: Datagrid */
+.snipr-afl-theme-datagrid .snipr-afl-page-hero {
+  background: linear-gradient(90deg, #0f172a, #1e293b); color: #f8fafc; border: none;
+}
+.snipr-afl-theme-datagrid .snipr-afl-datagrid thead { background: #0f172a; color: #f8fafc; }
+
+/* Theme: Studio */
+.snipr-afl-theme-studio .snipr-afl-page-hero {
+  background: linear-gradient(135deg, #fdf4ff, #fae8ff); border-bottom-color: #f0abfc;
+}
+.snipr-afl-theme-studio .snipr-afl-section { border-color: #f0abfc; }
+
+/* Theme: Pipeline */
+.snipr-afl-theme-pipeline .snipr-afl-page-hero {
+  background: linear-gradient(135deg, #042f2e, #0d9488); color: #ecfdf5; border: none;
+}
+.snipr-afl-theme-pipeline .snipr-afl-page-subtitle { color: #99f6e4; }
+
+/* Theme: Matrix */
+.snipr-afl-theme-matrix .snipr-afl-page-hero {
+  background: linear-gradient(135deg, #1e1b4b, #4338ca); color: #e0e7ff; border: none;
+}
+.snipr-afl-theme-matrix .snipr-afl-matrix-row { background: #eef2ff; border-color: #c7d2fe; }
+
+/* Theme: Vault */
+.snipr-afl-theme-vault .snipr-afl-page-hero {
+  background: linear-gradient(135deg, #18181b, #27272a); color: #fafafa; border: none;
+}
+.snipr-afl-theme-vault .snipr-afl-section { background: #fafafa; border-color: #d4d4d8; }
+.snipr-afl-theme-vault .snipr-afl-vault-field { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-bottom: 12px; }
+
+/* Theme: Catalog */
+.snipr-afl-theme-catalog .snipr-afl-page-hero {
+  background: linear-gradient(135deg, #fff7ed, #ffedd5); border-bottom-color: #fdba74;
+}
+
+/* ── Sections (function blocks) ── */
+.snipr-afl-section {
+  background: var(--afl-surface); border: 1px solid var(--afl-border);
+  border-radius: 14px; overflow: hidden; box-shadow: 0 1px 3px rgba(15,23,42,.06);
+}
+.snipr-afl-section-head {
+  display: flex; align-items: flex-start; gap: 12px;
+  padding: 16px 20px; border-bottom: 1px solid var(--afl-border); background: #fafafa;
+}
+.snipr-afl-section-icon { font-size: 22px; width: 22px; height: 22px; color: var(--afl-accent); margin-top: 2px; }
+.snipr-afl-section-title { margin: 0; font-size: 15px; font-weight: 700; }
+.snipr-afl-section-desc { margin: 4px 0 0; font-size: 12px; color: var(--afl-muted); }
+.snipr-afl-section-badge {
+  margin-left: auto; font-size: 10px; font-weight: 700; text-transform: uppercase;
+  padding: 4px 10px; border-radius: 999px; background: #ede9fe; color: #5b21b6;
+}
+.snipr-afl-section-body { padding: 18px 20px; }
+
+/* ── Dual URL ── */
+.snipr-afl-dual-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+@media (max-width: 700px) { .snipr-afl-dual-grid { grid-template-columns: 1fr; } }
+.snipr-afl-dual-card { padding: 14px; border-radius: 10px; border: 1px solid var(--afl-border); }
+.snipr-afl-dual-card span { display: block; font-size: 11px; font-weight: 700; text-transform: uppercase; margin-bottom: 6px; }
+.snipr-afl-dual-wp { background: #eff6ff; border-color: #bfdbfe; }
+.snipr-afl-dual-sn { background: #f5f3ff; border-color: #ddd6fe; }
+.snipr-afl-dual-card code { font-size: 12px; word-break: break-all; }
+
+/* ── Metrics (dashboard) ── */
+.snipr-afl-metric-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; }
+.snipr-afl-metric { padding: 16px; border-radius: 12px; color: #fff; }
+.snipr-afl-metric span { display: block; font-size: 11px; opacity: .85; margin-bottom: 6px; }
+.snipr-afl-metric strong { font-size: 28px; font-weight: 800; }
+.snipr-afl-metric strong small { font-size: 14px; opacity: .8; }
+.snipr-afl-metric-purple { background: linear-gradient(135deg, #7c3aed, #6d28d9); }
+.snipr-afl-metric-blue { background: linear-gradient(135deg, #2563eb, #1d4ed8); }
+.snipr-afl-metric-teal { background: linear-gradient(135deg, #0d9488, #0f766e); }
+.snipr-afl-metric-green { background: linear-gradient(135deg, #059669, #047857); }
+.snipr-afl-metric-red { background: linear-gradient(135deg, #dc2626, #b91c1c); }
+.snipr-afl-sparkline-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 12px; }
+.snipr-afl-sparkline-card { padding: 12px; border: 1px solid #e5e7eb; border-radius: 10px; background: #fff; }
+.snipr-afl-sparkline-card strong { display: block; font-size: 12px; margin-bottom: 6px; color: #374151; }
+
+/* ── Timeline ── */
+.snipr-afl-timeline { display: flex; flex-direction: column; gap: 8px; }
+.snipr-afl-timeline-item {
+  display: grid; grid-template-columns: 1fr auto auto; gap: 12px; align-items: center;
+  padding: 12px 14px; border-radius: 10px; border: 1px solid var(--afl-border);
+  text-decoration: none; color: inherit;
+}
+.snipr-afl-timeline-item:hover { background: #f8fafc; border-color: #c4b5fd; }
+.snipr-afl-timeline-item span { font-size: 12px; color: var(--afl-muted); }
+
+/* ── Action grid ── */
+.snipr-afl-action-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+.snipr-afl-action-card {
+  display: flex; align-items: center; gap: 10px; padding: 14px; border-radius: 10px;
+  border: 1px solid var(--afl-border); text-decoration: none; color: var(--afl-text); font-weight: 600; font-size: 13px;
+}
+.snipr-afl-action-card:hover { background: #f5f3ff; border-color: #c4b5fd; }
+
+/* ── Datagrid ── */
+.snipr-afl-filter-bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.snipr-afl-datagrid-wrap { overflow-x: auto; border-radius: 10px; border: 1px solid var(--afl-border); }
+.snipr-afl-datagrid { margin: 0; border: none; }
+.snipr-afl-datagrid th { padding: 12px 14px; font-size: 11px; text-transform: uppercase; letter-spacing: .04em; }
+.snipr-afl-datagrid td { padding: 12px 14px; vertical-align: middle; }
+.snipr-afl-chip {
+  border: 1px solid #bfdbfe; background: #eff6ff; border-radius: 6px; padding: 4px 8px;
+  font-size: 11px; cursor: pointer; max-width: 180px; overflow: hidden; text-overflow: ellipsis;
+}
+.snipr-afl-chip-sn { border-color: #ddd6fe; background: #f5f3ff; }
+
+/* ── Studio form ── */
+.snipr-afl-field-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.snipr-afl-field-grid-3 { grid-template-columns: repeat(3, 1fr); }
+.snipr-afl-span2 { grid-column: span 2; }
+.snipr-afl-field-grid label { display: flex; flex-direction: column; gap: 6px; font-size: 12px; font-weight: 600; }
+.snipr-afl-live-urls { display: flex; flex-direction: column; gap: 8px; }
+.snipr-afl-live-pill {
+  text-align: left; padding: 10px 14px; border-radius: 8px; border: 1px solid #bfdbfe;
+  background: #eff6ff; font-size: 12px; cursor: pointer; word-break: break-all;
+}
+.snipr-afl-live-pill-sn { border-color: #ddd6fe; background: #f5f3ff; }
+.snipr-afl-toggle-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+.snipr-afl-toggle {
+  display: flex; align-items: center; gap: 10px; padding: 12px; border-radius: 10px;
+  border: 1px solid var(--afl-border); cursor: pointer; font-size: 13px;
+}
+.snipr-afl-toggle input { margin: 0; }
+
+/* ── Pipeline ── */
+.snipr-afl-pipeline-steps { display: flex; gap: 12px; margin-bottom: 16px; flex-wrap: wrap; }
+.snipr-afl-step {
+  flex: 1; min-width: 120px; padding: 12px; border-radius: 10px; background: #ecfdf5;
+  border: 1px solid #6ee7b7; font-size: 13px; font-weight: 600;
+}
+.snipr-afl-step span {
+  display: inline-flex; width: 22px; height: 22px; border-radius: 50%; background: #0d9488;
+  color: #fff; align-items: center; justify-content: center; font-size: 12px; margin-right: 8px;
+}
+.snipr-afl-upload-zone .snipr-afl-drop {
+  border: 2px dashed #5eead4; border-radius: 14px; padding: 40px; text-align: center; background: #f0fdfa;
+}
+.snipr-afl-upload-zone .dashicons { font-size: 40px; width: 40px; height: 40px; color: #0d9488; }
+
+/* ── Matrix ── */
+.snipr-afl-matrix { display: flex; flex-direction: column; gap: 8px; }
+.snipr-afl-matrix-row {
+  display: grid; grid-template-columns: 1.2fr 1.5fr 70px 50px; gap: 10px; align-items: center;
+  padding: 10px 12px; border-radius: 10px; border: 1px solid #c7d2fe;
+}
+.snipr-afl-matrix-kw { font-weight: 600; }
+
+/* ── Functions catalog table ── */
+.snipr-afl-fn-table code { font-size: 11px; background: #f1f5f9; padding: 2px 6px; border-radius: 4px; }
+
+/* ── Misc ── */
+.snipr-afl-row-meta { font-size: 11px; color: var(--afl-muted); margin-top: 4px; }
+.snipr-afl-badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 10px; font-weight: 700; text-transform: uppercase; }
+.snipr-afl-badge-green { background: #d1fae5; color: #065f46; }
+.snipr-afl-badge-amber { background: #fef3c7; color: #92400e; }
+.snipr-afl-badge-red { background: #fee2e2; color: #991b1b; }
+.snipr-afl-slug-row { display: flex; gap: 8px; align-items: center; }
+.snipr-afl-slug-row input { flex: 1; }
+.snipr-afl-rules-row { display: grid; grid-template-columns: 90px 1fr 100px 2fr; gap: 8px; margin-bottom: 8px; align-items: center; }
+@media (max-width: 782px) { .snipr-afl-rules-row { grid-template-columns: 1fr; } }
+.snipr-afl-muted { color: var(--afl-muted); }
+.snipr-afl-text-danger { color: #dc2626; }
+.snipr-afl-actions { display: flex; flex-wrap: wrap; gap: 8px; font-size: 12px; }
+.snipr-afl-code-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+.snipr-afl-code-card { padding: 12px; border-radius: 10px; background: #f8fafc; border: 1px solid var(--afl-border); }
+.snipr-afl-code-card code { display: block; margin-top: 6px; font-size: 11px; }
+.snipr-afl-help-list { margin: 0; padding-left: 18px; }
+.snipr-afl-empty { color: var(--afl-muted); font-style: italic; }
+.snipr-afl-dash-stats { display: flex; gap: 16px; list-style: none; margin: 0; padding: 0; }
+.snipr-afl-bio-admin-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.snipr-afl-bio-admin-item {
+  display: grid;
+  grid-template-columns: 24px 1fr 2fr 28px;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid var(--afl-border);
+  border-radius: 8px;
+  background: #fff;
+  padding: 8px;
+}
+.snipr-afl-bio-admin-item .dashicons-menu { cursor: move; color: var(--afl-muted); }
+.snipr-afl-bio-admin-item.is-dragging { opacity: .65; }
+
+@media (max-width: 900px) {
+  .snipr-afl-shell { grid-template-columns: 1fr; }
+  .snipr-afl-sidebar { border-right: none; border-bottom: 1px solid var(--afl-border); }
+  .snipr-afl-nav { flex-direction: row; flex-wrap: wrap; }
+  .snipr-afl-field-grid, .snipr-afl-field-grid-3 { grid-template-columns: 1fr; }
+  .snipr-afl-span2 { grid-column: span 1; }
+}
